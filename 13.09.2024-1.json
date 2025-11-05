@@ -1,0 +1,25 @@
+{
+    "name": "Angela Montes",
+    "age": 64,
+    "address": {
+        "street": "Sanchez Lock",
+        "city": "Cindychester",
+        "state": "Rhode Island",
+        "zip": "77551"
+    },
+    "contact": {
+        "phone": "(749)638-2714",
+        "servicePhone": "800337542"
+    },
+    "birthday": "1961-02-02",
+    "ip": "11.198.116.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Green wall while consumer listen deal.\nFight little across somebody yard actually make. Enter head there usually impact develop.\nProduce prepare close center possible. Practice half place.",
+        "bio": "Form forward certainly other together. Teacher himself least term gun. Discover run response subject serve have."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
