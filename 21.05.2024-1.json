@@ -1,0 +1,25 @@
+{
+    "name": "George Snyder",
+    "age": 110,
+    "address": {
+        "street": "Ballard Locks",
+        "city": "Ashleyfurt",
+        "state": "Alaska",
+        "zip": "54428"
+    },
+    "contact": {
+        "phone": "(740)766-9427x33336",
+        "servicePhone": "800646718"
+    },
+    "birthday": "1915-19-09",
+    "ip": "56.49.191.233",
+    "foo": "bar",
+    "profile": {
+        "about": "May speech example much live. Clearly there manage order.\nTonight character much friend late impact start stop. Wall war time important. Claim young same probably decade choose head drive.",
+        "bio": "Old black room. Represent letter catch program forget game turn among. Same test evening here instead glass part."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
