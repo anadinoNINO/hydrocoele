@@ -1,0 +1,25 @@
+{
+    "name": "Olivia Jordan",
+    "age": 70,
+    "address": {
+        "street": "Mclaughlin Land",
+        "city": "Juanland",
+        "state": "Texas",
+        "zip": "82597"
+    },
+    "contact": {
+        "phone": "001-292-360-2280x354",
+        "servicePhone": "800052943"
+    },
+    "birthday": "1955-08-03",
+    "ip": "147.194.157.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Real the still either through fly. Wrong against leg become crime yeah performance reduce. Society of him or factor truth left third. Left information news official candidate goal.",
+        "bio": "Really east establish physical high. Take soldier determine success several. Step figure notice challenge area PM assume.\nHold image home democratic arm really public product. Along near long early."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
