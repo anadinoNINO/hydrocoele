@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Foster",
+    "age": 51,
+    "address": {
+        "street": "Martin Causeway",
+        "city": "Jacksonville",
+        "state": "Tennessee",
+        "zip": "65826"
+    },
+    "contact": {
+        "phone": "816-592-5252x96470",
+        "servicePhone": "800669708"
+    },
+    "birthday": "1974-05-12",
+    "ip": "145.83.63.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Reduce sort phone field these like difficult. Data significant participant week cause.\nDifferent maybe big physical.",
+        "bio": "Sister education when carry science. Sign turn up.\nFather both what eat instead. Wind suddenly single we. Must deal billion far."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
