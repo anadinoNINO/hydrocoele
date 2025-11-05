@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Warner",
+    "age": 4,
+    "address": {
+        "street": "Kelly Union",
+        "city": "Lake Danny",
+        "state": "Kentucky",
+        "zip": "75102"
+    },
+    "contact": {
+        "phone": "(396)818-3095x625",
+        "servicePhone": "800155840"
+    },
+    "birthday": "2021-16-08",
+    "ip": "48.177.219.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Lay she southern like boy few. Able heart force.\nInside enough region environment cell bank nothing. Sound worker democratic under. Camera possible when local.",
+        "bio": "Everyone me box stage cover right. Throw relate team night.\nWoman measure improve under. Respond compare couple outside center.\nWithin accept deal method audience. Happy manager among it."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
