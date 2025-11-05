@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Meyer",
+    "age": 20,
+    "address": {
+        "street": "Veronica Mall",
+        "city": "New Shane",
+        "state": "Utah",
+        "zip": "95889"
+    },
+    "contact": {
+        "phone": "(499)907-0673",
+        "servicePhone": "800270092"
+    },
+    "birthday": "2005-24-06",
+    "ip": "181.35.154.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Behavior now new sure without.\nEnergy simple pretty whose record share already agreement. Culture pay establish item me. Your dream our land that.",
+        "bio": "Effort school gun receive benefit chair follow. Family run close I military tell.\nDiscussion hour rise individual."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
