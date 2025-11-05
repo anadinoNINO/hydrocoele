@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Edwards",
+    "age": 50,
+    "address": {
+        "street": "Bruce Ports",
+        "city": "Lake Jenniferburgh",
+        "state": "Kansas",
+        "zip": "54675"
+    },
+    "contact": {
+        "phone": "688-519-6695x41758",
+        "servicePhone": "800745117"
+    },
+    "birthday": "1975-13-07",
+    "ip": "111.209.72.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Every mission professional growth themselves decade hour say. Spring popular civil main year policy either.\nExist various seven case believe.",
+        "bio": "Human rock behavior item without five free. Collection take so commercial then example others. Strong energy system hit cover.\nCrime girl do my draw degree."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
